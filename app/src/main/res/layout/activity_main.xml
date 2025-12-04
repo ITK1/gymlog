@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F7FA"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#1565C0"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="16dp"
+        android:paddingVertical="12dp"
+        android:elevation="4dp">
+
+        <TextView
+            android:id="@+id/txtWelcome"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="HOME WORKOUT"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold"/>
+
+        <Button
+            android:id="@+id/btnProfile"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:layout_marginEnd="8dp"
+            android:backgroundTint="#42A5F5"
+            android:text="Hồ Sơ"
+            android:textColor="#FFF"
+            android:textSize="12sp"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:minHeight="0dp"
+            app:cornerRadius="18dp" />
+
+        <Button
+            android:id="@+id/btnLogout"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:backgroundTint="#0D47A1"
+            android:text="Thoát"
+            android:textColor="#FFF"
+            android:textSize="12sp"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:minHeight="0dp"
+            app:cornerRadius="18dp" />
+    </LinearLayout>
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="4dp"
+        app:cardCornerRadius="24dp"
+        app:cardElevation="2dp"
+        app:cardBackgroundColor="#FFFFFF">
+
+        <androidx.appcompat.widget.SearchView
+            android:id="@+id/searchView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:queryHint="Tìm bài tập (VD: Plank...)"
+            app:iconifiedByDefault="false"
+            app:queryBackground="@null"
+            android:background="@null"/>
+    </androidx.cardview.widget.CardView>
+
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scrollbars="none"
+        android:paddingVertical="8dp"
+        android:clipToPadding="false"
+        android:paddingHorizontal="12dp">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnFav"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:layout_marginEnd="8dp"
+                android:backgroundTint="#E91E63"
+                android:text="❤ Đã lưu"
+                android:textColor="#FFF"
+                android:textSize="12sp"
+                app:cornerRadius="20dp" />
+
+            <Button
+                android:id="@+id/btnAll"
+                android:text="All"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:layout_marginEnd="8dp"
+                android:backgroundTint="#2196F3"
+                android:textColor="#FFF"
+                android:textSize="12sp"
+                app:cornerRadius="20dp" />
+
+            <Button android:id="@+id/btnFullBody" android:text="Full Body" android:layout_width="wrap_content" android:layout_height="40dp" android:layout_marginEnd="8dp" android:backgroundTint="#2196F3" android:textColor="#FFF" android:textSize="12sp" app:cornerRadius="20dp" />
+            <Button android:id="@+id/btnAbs" android:text="Abs" android:layout_width="wrap_content" android:layout_height="40dp" android:layout_marginEnd="8dp" android:backgroundTint="#2196F3" android:textColor="#FFF" android:textSize="12sp" app:cornerRadius="20dp" />
+            <Button android:id="@+id/btnChest" android:text="Chest" android:layout_width="wrap_content" android:layout_height="40dp" android:layout_marginEnd="8dp" android:backgroundTint="#2196F3" android:textColor="#FFF" android:textSize="12sp" app:cornerRadius="20dp" />
+            <Button android:id="@+id/btnArm" android:text="Arm" android:layout_width="wrap_content" android:layout_height="40dp" android:layout_marginEnd="8dp" android:backgroundTint="#2196F3" android:textColor="#FFF" android:textSize="12sp" app:cornerRadius="20dp" />
+            <Button android:id="@+id/btnLeg" android:text="Leg" android:layout_width="wrap_content" android:layout_height="40dp" android:layout_marginEnd="8dp" android:backgroundTint="#2196F3" android:textColor="#FFF" android:textSize="12sp" app:cornerRadius="20dp" />
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginBottom="8dp"
+        app:cardCornerRadius="16dp"
+        app:cardElevation="4dp"
+        app:cardBackgroundColor="#FFFFFF">
+
+        <LinearLayout
+            android:id="@+id/layoutAdminInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:visibility="visible">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="QUẢN LÝ BÀI TẬP"
+                android:textColor="#1565C0"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="8dp"/>
+
+            <EditText
+                android:id="@+id/edtExerciseName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@android:drawable/editbox_background_normal"
+                android:hint="Tên bài (VD: Jumping Jacks)"
+                android:padding="10dp"
+                android:textSize="14sp"
+                android:layout_marginBottom="5dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="5dp">
+
+                <EditText
+                    android:id="@+id/edtReps"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:background="@android:drawable/editbox_background_normal"
+                    android:hint="Reps (VD: x20)"
+                    android:padding="10dp"
+                    android:textSize="14sp"
+                    android:layout_marginEnd="5dp"/>
+
+                <Spinner
+                    android:id="@+id/spinnerCategory"
+                    android:layout_width="120dp"
+                    android:layout_height="40dp"
+                    android:background="@android:drawable/btn_dropdown"
+                    android:spinnerMode="dropdown"/>
+            </LinearLayout>
+
+            <EditText
+                android:id="@+id/edtVideoLink"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@android:drawable/editbox_background_normal"
+                android:hint="Link Youtube"
+                android:padding="10dp"
+                android:textSize="14sp"
+                android:layout_marginBottom="10dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <Button
+                    android:id="@+id/btnPickImage"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Chọn Ảnh"
+                    android:textColor="#FFF"
+                    android:textSize="12sp"
+                    android:backgroundTint="#FF9800"
+                    app:cornerRadius="8dp"
+                    android:minHeight="40dp"/>
+
+                <ImageView
+                    android:id="@+id/imgPreview"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:src="@drawable/ic_launcher_background"
+                    android:layout_marginStart="10dp"
+                    android:scaleType="centerCrop"/>
+
+                <View android:layout_width="0dp" android:layout_weight="1" android:layout_height="0dp"/>
+
+                <Button
+                    android:id="@+id/btnAdd"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="LƯU BÀI"
+                    android:backgroundTint="#1565C0"
+                    android:textColor="#FFF"
+                    app:cornerRadius="8dp"
+                    android:minHeight="40dp"/>
+            </LinearLayout>
+
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:paddingTop="0dp"
+        android:clipToPadding="false"/>
+
+</LinearLayout>
